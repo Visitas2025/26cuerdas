@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Vista 360 - 26 Cuerdas</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/photo-sphere-viewer/dist/photo-sphere-viewer.css">
+</head>
+
+<body style="margin:0;">
+
+<div id="viewer" style="width:100vw; height:100vh;"></div>
+
+<script src="https://unpkg.com/three/build/three.min.js"></script>
+<script src="https://unpkg.com/photo-sphere-viewer/dist/photo-sphere-viewer.js"></script>
+
+<script>
+  const viewer = new PhotoSphereViewer.Viewer({
+    container: document.querySelector('#viewer'),
+    panorama: '006_0001_20260319233819.jpg',
+  });
+</script>
+
+</body>
+</html>
